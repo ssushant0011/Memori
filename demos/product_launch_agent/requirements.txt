@@ -1,6 +1,6 @@
 streamlit==1.49.1
-agno==2.0.2
-requests==2.32.5
+agno==2.2.2
+requests==2.33.0
 beautifulsoup4==4.14.2
 lxml==6.0.2
 memorisdk==2.3.0
